@@ -1,0 +1,12 @@
+HERRAMIENTAS (no forman parte de la web publicada)
+
+1-VER-WEB-LOCAL.bat            Abre la web en http://localhost:8010 para revisarla antes de publicar.
+2-PUBLICAR-EN-GITHUB.bat       Sube los cambios a GitHub; Vercel publica la web en unos minutos.
+3-VER-PAGINAS-EN-RUSO.bat      Abre las dos paginas en ruso (Altea y Calpe) en el navegador.
+ORDENAR-ARCHIVOS-ANTIGUOS.bat  Solo una vez: mueve a carpetas los scripts y copias sueltas.
+
+scripts-antiguos\   Scripts antiguos del blog (no se usan para publicar).
+copias-seguridad\   Copias ZIP de versiones anteriores de la web.
+
+Paginas en ruso (tambien en la web publicada):
+  /ru/advokat-altea.html     /ru/advokat-kalpe.html

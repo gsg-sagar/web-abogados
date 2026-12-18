@@ -1,0 +1,5 @@
+_copia-web-anterior*.zip
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

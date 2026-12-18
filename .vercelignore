@@ -1,0 +1,5 @@
+*.py
+*.bat
+*.zip
+translation_extract.json
+_HERRAMIENTAS/

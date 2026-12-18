@@ -1,6 +1,36 @@
 {
   "redirects": [
     {
+      "source": "/impuestos-no-residentes",
+      "destination": "/asesoria-fiscal-callosa.html",
+      "permanent": false
+    },
+    {
+      "source": "/impuestos-no-residentes/",
+      "destination": "/asesoria-fiscal-callosa.html",
+      "permanent": false
+    },
+    {
+      "source": "/impuestos-no-residentes.html",
+      "destination": "/asesoria-fiscal-callosa.html",
+      "permanent": false
+    },
+    {
+      "source": "/en/non-resident-property-tax-spain",
+      "destination": "/en/tax-corporate-law-advisors.html",
+      "permanent": false
+    },
+    {
+      "source": "/en/non-resident-property-tax-spain/",
+      "destination": "/en/tax-corporate-law-advisors.html",
+      "permanent": false
+    },
+    {
+      "source": "/en/non-resident-property-tax-spain.html",
+      "destination": "/en/tax-corporate-law-advisors.html",
+      "permanent": false
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -167,7 +197,7 @@
     },
     {
       "source": "/blog/campana-de-la-renta-2025",
-      "destination": "/blog/campana-de-la-renta-2025/",
+      "destination": "/blog/campana-de-la-renta-2026/",
       "permanent": true
     },
     {
@@ -477,142 +507,142 @@
     },
     {
       "source": "/ley-segunda-oportunidad-alfaz-del-pi",
-      "destination": "/ley-segunda-oportunidad-alfaz-del-pi.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-alfaz-del-pi/",
-      "destination": "/ley-segunda-oportunidad-alfaz-del-pi.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-alicante",
-      "destination": "/ley-segunda-oportunidad-alicante.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-alicante/",
-      "destination": "/ley-segunda-oportunidad-alicante.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-altea-hills",
-      "destination": "/ley-segunda-oportunidad-altea-hills.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-altea-hills/",
-      "destination": "/ley-segunda-oportunidad-altea-hills.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-altea",
-      "destination": "/ley-segunda-oportunidad-altea.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-altea/",
-      "destination": "/ley-segunda-oportunidad-altea.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-beniarda",
-      "destination": "/ley-segunda-oportunidad-beniarda.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-beniarda/",
-      "destination": "/ley-segunda-oportunidad-beniarda.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-benidorm",
-      "destination": "/ley-segunda-oportunidad-benidorm.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-benidorm/",
-      "destination": "/ley-segunda-oportunidad-benidorm.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-bolulla",
-      "destination": "/ley-segunda-oportunidad-bolulla.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-bolulla/",
-      "destination": "/ley-segunda-oportunidad-bolulla.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-calpe",
-      "destination": "/ley-segunda-oportunidad-calpe.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-calpe/",
-      "destination": "/ley-segunda-oportunidad-calpe.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-finestrat",
-      "destination": "/ley-segunda-oportunidad-finestrat.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-finestrat/",
-      "destination": "/ley-segunda-oportunidad-finestrat.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-guadalest",
-      "destination": "/ley-segunda-oportunidad-guadalest.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-guadalest/",
-      "destination": "/ley-segunda-oportunidad-guadalest.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-la-nucia",
-      "destination": "/ley-segunda-oportunidad-la-nucia.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-la-nucia/",
-      "destination": "/ley-segunda-oportunidad-la-nucia.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-la-vila-joiosa",
-      "destination": "/ley-segunda-oportunidad-la-vila-joiosa.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-la-vila-joiosa/",
-      "destination": "/ley-segunda-oportunidad-la-vila-joiosa.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-polop",
-      "destination": "/ley-segunda-oportunidad-polop.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-polop/",
-      "destination": "/ley-segunda-oportunidad-polop.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-tarbena",
-      "destination": "/ley-segunda-oportunidad-tarbena.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
       "source": "/ley-segunda-oportunidad-tarbena/",
-      "destination": "/ley-segunda-oportunidad-tarbena.html",
+      "destination": "/ley-segunda-oportunidad.html",
       "permanent": true
     },
     {
@@ -637,153 +667,519 @@
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-alfaz-del-pi",
-      "destination": "/reclamacion-gastos-hipotecarios-alfaz-del-pi.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-alfaz-del-pi/",
-      "destination": "/reclamacion-gastos-hipotecarios-alfaz-del-pi.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-alicante",
-      "destination": "/reclamacion-gastos-hipotecarios-alicante.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-alicante/",
-      "destination": "/reclamacion-gastos-hipotecarios-alicante.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-altea-hills",
-      "destination": "/reclamacion-gastos-hipotecarios-altea-hills.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-altea-hills/",
-      "destination": "/reclamacion-gastos-hipotecarios-altea-hills.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-altea",
-      "destination": "/reclamacion-gastos-hipotecarios-altea.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-altea/",
-      "destination": "/reclamacion-gastos-hipotecarios-altea.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-beniarda",
-      "destination": "/reclamacion-gastos-hipotecarios-beniarda.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-beniarda/",
-      "destination": "/reclamacion-gastos-hipotecarios-beniarda.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-benidorm",
-      "destination": "/reclamacion-gastos-hipotecarios-benidorm.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-benidorm/",
-      "destination": "/reclamacion-gastos-hipotecarios-benidorm.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-bolulla",
-      "destination": "/reclamacion-gastos-hipotecarios-bolulla.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-bolulla/",
-      "destination": "/reclamacion-gastos-hipotecarios-bolulla.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-callosa-den-sarria",
-      "destination": "/reclamacion-gastos-hipotecarios-callosa-den-sarria.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-callosa-den-sarria/",
-      "destination": "/reclamacion-gastos-hipotecarios-callosa-den-sarria.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-calpe",
-      "destination": "/reclamacion-gastos-hipotecarios-calpe.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-calpe/",
-      "destination": "/reclamacion-gastos-hipotecarios-calpe.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-finestrat",
-      "destination": "/reclamacion-gastos-hipotecarios-finestrat.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-finestrat/",
-      "destination": "/reclamacion-gastos-hipotecarios-finestrat.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-guadalest",
-      "destination": "/reclamacion-gastos-hipotecarios-guadalest.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-guadalest/",
-      "destination": "/reclamacion-gastos-hipotecarios-guadalest.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-la-nucia",
-      "destination": "/reclamacion-gastos-hipotecarios-la-nucia.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-la-nucia/",
-      "destination": "/reclamacion-gastos-hipotecarios-la-nucia.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-la-vila-joiosa",
-      "destination": "/reclamacion-gastos-hipotecarios-la-vila-joiosa.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-la-vila-joiosa/",
-      "destination": "/reclamacion-gastos-hipotecarios-la-vila-joiosa.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-polop",
-      "destination": "/reclamacion-gastos-hipotecarios-polop.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-polop/",
-      "destination": "/reclamacion-gastos-hipotecarios-polop.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-tarbena",
-      "destination": "/reclamacion-gastos-hipotecarios-tarbena.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
     },
     {
       "source": "/reclamacion-gastos-hipotecarios-tarbena/",
-      "destination": "/reclamacion-gastos-hipotecarios-tarbena.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
       "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-alfaz-del-pi.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-alicante.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-altea-hills.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-altea.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-beniarda.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-benidorm.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-bolulla.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-calpe.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-finestrat.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-guadalest.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-la-nucia.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-la-vila-joiosa.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-polop.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/ley-segunda-oportunidad-tarbena.html",
+      "destination": "/ley-segunda-oportunidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-alfaz-del-pi.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-alicante.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-altea-hills.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-altea.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-beniarda.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-benidorm.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-bolulla.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-callosa-den-sarria.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-calpe.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-finestrat.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-guadalest.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-la-nucia.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-la-vila-joiosa.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-polop.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios-tarbena.html",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/campana-de-la-renta-2025/",
+      "destination": "/blog/campana-de-la-renta-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/campana-de-la-renta-2025/index.html",
+      "destination": "/blog/campana-de-la-renta-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/reclamacion-gastos-hipotecarios/",
+      "destination": "/reclamacion-gastos-hipotecarios.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/civil-family-inheritance-lawyers",
+      "destination": "/en/civil-family-inheritance-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/civil-family-inheritance-lawyers/",
+      "destination": "/en/civil-family-inheritance-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/criminal-defence-lawyers",
+      "destination": "/en/criminal-defence-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/criminal-defence-lawyers/",
+      "destination": "/en/criminal-defence-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/employment-lawyers",
+      "destination": "/en/employment-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/employment-lawyers/",
+      "destination": "/en/employment-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/debt-relief-second-chance-law",
+      "destination": "/en/debt-relief-second-chance-law.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/debt-relief-second-chance-law/",
+      "destination": "/en/debt-relief-second-chance-law.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/tax-corporate-law-advisors",
+      "destination": "/en/tax-corporate-law-advisors.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/tax-corporate-law-advisors/",
+      "destination": "/en/tax-corporate-law-advisors.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/mortgage-costs-claims",
+      "destination": "/en/mortgage-costs-claims.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/mortgage-costs-claims/",
+      "destination": "/en/mortgage-costs-claims.html",
+      "permanent": true
+    },
+    {
+      "source": "/abogados-herencias",
+      "destination": "/abogados-herencias.html",
+      "permanent": true
+    },
+    {
+      "source": "/abogados-herencias/",
+      "destination": "/abogados-herencias.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/inheritance-lawyers",
+      "destination": "/en/inheritance-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/inheritance-lawyers/",
+      "destination": "/en/inheritance-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/abogados-divorcios",
+      "destination": "/abogados-divorcios.html",
+      "permanent": true
+    },
+    {
+      "source": "/abogados-divorcios/",
+      "destination": "/abogados-divorcios.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/divorce-lawyers",
+      "destination": "/en/divorce-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/divorce-lawyers/",
+      "destination": "/en/divorce-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/abogados-alquileres-ocupacion",
+      "destination": "/abogados-alquileres-ocupacion.html",
+      "permanent": true
+    },
+    {
+      "source": "/abogados-alquileres-ocupacion/",
+      "destination": "/abogados-alquileres-ocupacion.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/rental-eviction-lawyers",
+      "destination": "/en/rental-eviction-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/rental-eviction-lawyers/",
+      "destination": "/en/rental-eviction-lawyers.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-altea",
+      "destination": "/en/lawyers-altea.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-altea/",
+      "destination": "/en/lawyers-altea.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-la-nucia",
+      "destination": "/en/lawyers-la-nucia.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-la-nucia/",
+      "destination": "/en/lawyers-la-nucia.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-benidorm",
+      "destination": "/en/lawyers-benidorm.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-benidorm/",
+      "destination": "/en/lawyers-benidorm.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-calpe",
+      "destination": "/en/lawyers-calpe.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-calpe/",
+      "destination": "/en/lawyers-calpe.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-finestrat",
+      "destination": "/en/lawyers-finestrat.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-finestrat/",
+      "destination": "/en/lawyers-finestrat.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-polop",
+      "destination": "/en/lawyers-polop.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-polop/",
+      "destination": "/en/lawyers-polop.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-alfaz-del-pi",
+      "destination": "/en/lawyers-alfaz-del-pi.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/lawyers-alfaz-del-pi/",
+      "destination": "/en/lawyers-alfaz-del-pi.html",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }
