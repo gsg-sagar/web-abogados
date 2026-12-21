@@ -924,13 +924,19 @@
   (function(){
     const bar = document.getElementById('scroll-progress');
     if(!bar) return;
-    function upd(){
-      const st = window.scrollY;
-      const h  = document.documentElement.scrollHeight - window.innerHeight;
-      bar.style.width = (h > 0 ? (st/h)*100 : 0) + '%';
+    let max = 0, tick = 0;
+    function paint(){
+      tick = 0;
+      bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
     }
-    window.addEventListener('scroll', upd, {passive:true});
-    upd();
+    function queue(){ if(!tick) tick = requestAnimationFrame(paint); }
+    /* la altura solo se mide cuando cambia, no en cada paso del scroll */
+    function measure(){ max = document.documentElement.scrollHeight - window.innerHeight; queue(); }
+    window.addEventListener('scroll', queue, {passive:true});
+    window.addEventListener('resize', measure);
+    if('ResizeObserver' in window) new ResizeObserver(measure).observe(document.body);
+    else window.addEventListener('load', measure);
+    measure();
   })();
 
   /* Scroll-reveal */

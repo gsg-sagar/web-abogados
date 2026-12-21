@@ -62,14 +62,18 @@
   track.addEventListener('dragstart', function (e) { e.preventDefault(); });
   sec.addEventListener('mouseenter', function () { paused = true; }); sec.addEventListener('mouseleave', function () { paused = false; });
   sec.addEventListener('focusin', function () { paused = true; }); sec.addEventListener('focusout', function () { paused = false; });
-  addEventListener('resize', mark);
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (x) { seen = x[0].isIntersecting; }, { threshold: 0.4 }).observe(track); else seen = true;
+  /* en móvil, ocultar la barra del navegador lanza "resize": solo se recalcula si cambia el ancho */
+  var ancho = innerWidth;
+  addEventListener('resize', function () { if (innerWidth !== ancho) { ancho = innerWidth; mark(); } });
   function loop(t) {
     var dt = t - (last0 || t); last0 = t;
     var run = !still && !paused && !drag && seen && !document.hidden && t >= resumeAt;
     if (run) { elapsed += dt; if (elapsed >= DWELL) { go(1); } }
-    fill.style.transform = 'scaleX(' + (still ? 0 : Math.min(1, elapsed / DWELL)) + ')';
-    raf = requestAnimationFrame(loop);
+    fill.style.transform = 'scaleX(' + Math.min(1, elapsed / DWELL) + ')';
+    raf = seen ? requestAnimationFrame(loop) : 0;
   }
-  track.style.scrollSnapType = 'none'; track.scrollLeft = 2 * N * step(); track.style.scrollSnapType = ''; mark(); if (!still) raf = requestAnimationFrame(loop);
+  /* el bucle solo corre mientras las reseñas están a la vista */
+  function view(v) { seen = v; if (v && !still && !raf) { last0 = 0; raf = requestAnimationFrame(loop); } }
+  track.style.scrollSnapType = 'none'; track.scrollLeft = 2 * N * step(); track.style.scrollSnapType = ''; mark();
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (x) { view(x[x.length - 1].isIntersecting); }, { threshold: 0.4 }).observe(track); else view(true);
 })();
