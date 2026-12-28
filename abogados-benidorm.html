@@ -483,12 +483,12 @@
   <!-- Mapa Interactivo Maquetado -->
   <div class="max-w-6xl mx-auto px-[5vw] pb-24 relative z-10 reveal">
     <div class="w-full h-[400px] sm:h-[480px] relative rounded-xl overflow-hidden shadow-[0_20px_50px_rgba(15,28,53,0.1)]" style="border:1px solid rgba(201,168,76,.3); background:var(--ivory);">
-      <iframe
-        title="Mapa — Saval García Abogados, C/ Ramón y Cajal 14, 03510 Callosa d'en Sarrià, Alicante"
-        src="https://www.google.com/maps?q=38.6495875,-0.1200701&amp;output=embed"
-        class="w-full h-full border-0 block"
-        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
+      <div class="mapa">
+        <p class="serif">C/ Ramón y Cajal, 14, 1º<br>03510 Callosa d'en Sarrià (Alicante)</p>
+        <button type="button" data-mapa="https://www.google.com/maps?q=38.6495875,-0.1200701&amp;output=embed" data-titulo="Mapa — Saval García Abogados, C/ Ramón y Cajal 14, 03510 Callosa d'en Sarrià, Alicante">Ver el mapa</button>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Saval+Garc%C3%ADa+Abogados+Callosa+d%27en+Sarri%C3%A0" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        <small>El mapa lo sirve Google, que puede instalar sus propias cookies.</small>
+      </div>
       <!-- Viñeta interior sutil -->
       <div class="absolute inset-0 pointer-events-none rounded-xl" style="box-shadow: inset 0 0 0 1px rgba(15,28,53,0.05);"></div>
     </div>

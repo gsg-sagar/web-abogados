@@ -44,4 +44,20 @@
       if (v === 'no' && before === 'si') location.reload();
     } else if (banner) { banner.hidden = false; banner.querySelector('button').focus(); }
   });
+
+  /* Contactos: solo se miden si el visitante aceptó las cookies */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]'); if (!a || !gaOn || window['ga-disable-' + GA]) return;
+    var h = a.href, n = /^tel:/.test(h) ? 'clic_telefono' : /^mailto:/.test(h) ? 'clic_correo' : /^https:\/\/wa\.me\//.test(h) ? 'clic_whatsapp' : '';
+    if (n) gtag('event', n, { idioma: document.documentElement.lang });
+  });
+
+  /* Mapa: Google no carga nada hasta que el visitante lo pide */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-mapa]'); if (!b) return;
+    var f = document.createElement('iframe');
+    f.title = b.getAttribute('data-titulo'); f.src = b.getAttribute('data-mapa'); f.allowFullscreen = true;
+    f.referrerPolicy = 'no-referrer-when-downgrade'; f.className = 'w-full h-full border-0 block'; f.tabIndex = -1;
+    b.closest('.mapa').replaceWith(f); f.focus();
+  });
 })();
